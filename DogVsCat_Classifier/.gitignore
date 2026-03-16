@@ -1,0 +1,10 @@
+# Ignore dataset
+train/
+test/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints
